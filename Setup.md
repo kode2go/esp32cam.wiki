@@ -1,5 +1,7 @@
 # Install
 
+See: https://randomnerdtutorials.com/esp32-cam-video-streaming-face-recognition-arduino-ide/
+
 1. Install ESP32 Driver
 
 2. Connect ESP32 Cam to Laptop
